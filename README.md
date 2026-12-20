@@ -20,7 +20,8 @@ manifest.
   three-minute presentation script.
 - `05_Agile_Artifacts/` - burndown chart, product backlog, sprint plan and
   overview workbook.
-- `06_Source_Code/` - face-data protection utility and source-code README.
+- `06_Source_Code/` - face-data protection utility, micro:bit control program
+  and source-code README.
 
 ## Demo video
 
@@ -38,3 +39,7 @@ python face_hash.py verify face_hashes.json
 
 The utility performs an integrity check. It is not encryption and it does not
 replace the face template used by the recognition system.
+
+The micro:bit control program is
+`06_Source_Code/robot/robot_face_numbers.py`. It reads face ID lines over UART
+from the vision sensor and displays the mapped number on the LED matrix.

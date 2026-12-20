@@ -23,9 +23,8 @@ replace the face template used by the recognition system.
 
 ## robot/ control program
 
-The micro:bit control program is maintained in the project GitHub repository
-under `robot/`. Add the final control program file(s) to this folder before
-submission if the assessor requires the robot code to be submitted as a
-separate source file. The report already contains the core face-to-number
-mapping in Section 3.4 and a labelled space for the complete listing in
-Appendix C.
+`robot/robot_face_numbers.py` is the micro:bit MicroPython controller. It
+reads one face ID per line over UART from the AI vision sensor, maps ID1 to
+`1`, ID2 to `2`, and any unknown or invalid input to `0`, then displays the
+digit on the LED matrix. The complete program is also reproduced in Appendix C
+of the technical report.
