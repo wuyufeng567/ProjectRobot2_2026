@@ -22,6 +22,10 @@ manifest.
   overview workbook.
 - `06_Source_Code/` - face-data protection utility and source-code README.
 
+## Demo video
+
+https://m.bilibili.com/video/BV1VGUHzsEyG
+
 ## Source code
 
 `06_Source_Code/face_hash.py` creates and verifies SHA-256 manifests for stored
